@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+#Recording your name and the date
 
 echo "What is your first name?"
 read -r first_name
